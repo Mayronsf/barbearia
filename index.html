@@ -17,12 +17,16 @@
   <!-- Ícones desenhados (um traço, uma espessura) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <symbol id="rb" viewBox="0 0 100 120">
-        <rect x="9" y="8" width="13" height="104" fill="currentColor"/>
-        <rect x="25" y="8" width="5" height="104" fill="currentColor"/>
-        <path d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" fill="none" stroke="currentColor" stroke-width="9"/>
-        <path d="M36 30 L88 113" fill="none" stroke="currentColor" stroke-width="9"/>
-        <path d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" fill="none" stroke="currentColor" stroke-width="9"/>
+      <symbol id="rb" viewBox="200 80 420 580">
+        <g fill="none" stroke="currentColor" stroke-linejoin="miter" stroke-miterlimit="8">
+        <path d="M234 90 V644" stroke-width="48"/>
+        <path d="M304 90 V644" stroke-width="52"/>
+        <path d="M210 114 H432 A96 125 0 0 1 432 364 H395" stroke-width="48"/>
+        <path d="M474 176 L377 365 L545 652" stroke-width="44" clip-path="url(#rb-corte)"/>
+        <path d="M500 392 A82 100 0 0 1 515 590" stroke-width="46"/>
+        <path d="M210 620 H540" stroke-width="48"/>
+        </g>
+        <defs><clipPath id="rb-corte"><rect x="0" y="0" width="800" height="644"/></clipPath></defs>
       </symbol>
       <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
       <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
@@ -73,13 +77,15 @@
             <defs><path id="selo-circulo" d="M100 100 m-82 0 a82 82 0 1 1 164 0 a82 82 0 1 1 -164 0"/></defs>
             <text><textPath href="#selo-circulo" textLength="510" lengthAdjust="spacing">R.BLACK BARBEARIA • R.BLACK BARBEARIA •</textPath></text>
           </svg>
-          <svg class="selo-rb" viewBox="0 0 100 120" fill="none" stroke="currentColor">
-            <path pathLength="1" d="M15.5 8 V112" stroke-width="13"/>
-            <path pathLength="1" d="M27.5 8 V112" stroke-width="5"/>
-            <path pathLength="1" d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" stroke-width="9"/>
-            <path pathLength="1" d="M36 30 L88 113" stroke-width="9"/>
-            <path pathLength="1" d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" stroke-width="9"/>
-          </svg>
+          <svg class="selo-rb" viewBox="200 80 420 580" fill="none" stroke="currentColor" stroke-linejoin="miter" stroke-miterlimit="8">
+          <path pathLength="1" d="M234 90 V644" stroke-width="48"/>
+          <path pathLength="1" d="M304 90 V644" stroke-width="52"/>
+          <path pathLength="1" d="M210 114 H432 A96 125 0 0 1 432 364 H395" stroke-width="48"/>
+          <path pathLength="1" d="M474 176 L377 365 L545 652" stroke-width="44" clip-path="url(#selo-corte)"/>
+          <path pathLength="1" d="M500 392 A82 100 0 0 1 515 590" stroke-width="46"/>
+          <path pathLength="1" d="M210 620 H540" stroke-width="48"/>
+          <defs><clipPath id="selo-corte"><rect x="0" y="0" width="800" height="644"/></clipPath></defs>
+        </svg>
         </div>
         <h1 class="titulo-display bloco" aria-label="A experiência que você merece.">
           <span class="linha" aria-hidden="true">A experiência</span>

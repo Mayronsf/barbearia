@@ -614,12 +614,13 @@ html { scrollbar-color: var(--t5) var(--t0); scrollbar-width: thin; }
 .selo-anel { position: absolute; inset: 0; width: 100%; height: 100%; animation: selo-gira 48s linear infinite; }
 .selo-anel text { fill: var(--t10); font-family: var(--fonte); font-stretch: 125%; font-weight: 800; font-size: 15.5px; text-transform: uppercase; }
 @keyframes selo-gira { to { transform: rotate(360deg); } }
-.selo-rb { position: absolute; left: 50%; top: 50%; width: 34%; height: auto; transform: translate(-50%, -52%); overflow: visible; }
+.selo-rb { position: absolute; left: 50%; top: 50%; width: 31%; height: auto; transform: translate(-50%, -52%); overflow: visible; }
 .selo-rb path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: traca 1.1s var(--ease) forwards; }
 .selo-rb path:nth-child(2) { animation-delay: .12s; }
 .selo-rb path:nth-child(3) { animation-delay: .3s; }
 .selo-rb path:nth-child(4) { animation-delay: .48s; }
 .selo-rb path:nth-child(5) { animation-delay: .62s; }
+.selo-rb path:nth-child(6) { animation-delay: .74s; }
 @keyframes traca { to { stroke-dashoffset: 0; } }
 .selo-anel { opacity: 0; animation: selo-gira 48s linear infinite, aparece 1.2s .5s var(--ease) forwards; }
 @keyframes aparece { to { opacity: 1; } }

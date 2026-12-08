@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" fill="none" stroke="currentColor">
-  <!-- Monograma RB redesenhado a partir da parede da loja. Trocar pelo vetor original quando disponível. -->
-  <rect x="9" y="8" width="13" height="104" fill="currentColor" stroke="none"/>
-  <rect x="25" y="8" width="5" height="104" fill="currentColor" stroke="none"/>
-  <path d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" stroke-width="9" stroke-linejoin="miter"/>
-  <path d="M36 30 L88 113" stroke-width="9" stroke-linecap="butt"/>
-  <path d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" stroke-width="9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="200 80 420 580" fill="none" stroke="#0b0b0b" stroke-linejoin="miter" stroke-miterlimit="8">
+<!-- Monograma R.Black redesenhado a partir da logo oficial enviada pela barbearia. -->
+<path d="M234 90 V644" stroke-width="48"/>
+<path d="M304 90 V644" stroke-width="52"/>
+<path d="M210 114 H432 A96 125 0 0 1 432 364 H395" stroke-width="48"/>
+<path d="M474 176 L377 365 L545 652" stroke-width="44" clip-path="url(#c)"/>
+<path d="M500 392 A82 100 0 0 1 515 590" stroke-width="46"/>
+<path d="M210 620 H540" stroke-width="48"/>
+<defs><clipPath id="c"><rect x="0" y="0" width="800" height="644"/></clipPath></defs>
 </svg>
