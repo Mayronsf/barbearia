@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Barbearia R.Black · Pombos e Vitória de Santo Antão</title>
+  <meta name="description" content="Cortes, barba, prótese capilar, tratamentos e atendimento infantil em Pombos e Vitória de Santo Antão. Agende seu horário online.">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="icon" href="assets/logo-rb.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ícones desenhados (um traço, uma espessura) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="rb" viewBox="0 0 100 120">
+        <rect x="9" y="8" width="13" height="104" fill="currentColor"/>
+        <rect x="25" y="8" width="5" height="104" fill="currentColor"/>
+        <path d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" fill="none" stroke="currentColor" stroke-width="9"/>
+        <path d="M36 30 L88 113" fill="none" stroke="currentColor" stroke-width="9"/>
+        <path d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" fill="none" stroke="currentColor" stroke-width="9"/>
+      </symbol>
+      <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></g></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="M6.5 9.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5L12 4l8 6.5V20H14.5v-5.5h-5V20H4z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M15.5 5.2a3.4 3.4 0 0 1 0 6.6M18 14.8c1.9.7 3.1 2.4 3.5 5.2"/></g></symbol>
+      <symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M4 12h16"/></g></symbol>
+      <symbol id="i-scissors" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="6.5" cy="7" r="2.8"/><circle cx="6.5" cy="17" r="2.8"/><path d="M8.8 8.6L20 18M8.8 15.4L20 6"/></g></symbol>
+      <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.9" cy="7.1" r=".6" fill="currentColor"/></g></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 9 19z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2zM9 4.5v13M15 6.5v13" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5.5h2.6v13H8zM13.4 5.5H16v13h-2.6z" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="#topo" aria-label="Barbearia R.Black, início">
+      <svg class="marca-rb" aria-hidden="true"><use href="#rb"/></svg>
+      <span class="marca-nome">R.Black<small>Barbearia</small></span>
+    </a>
+    <nav class="topo-nav" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#kids">Kids</a>
+      <a href="#protese">Prótese</a>
+      <a href="#unidades">Unidades</a>
+      <a href="#equipe">Equipe</a>
+    </nav>
+    <button class="botao botao-claro topo-cta" data-agendar>Agendar horário</button>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ABERTURA -->
+    <section class="abertura" id="topo">
+      <div class="abertura-texto">
+        <div class="selo" aria-hidden="true">
+          <svg class="selo-anel" viewBox="0 0 200 200">
+            <defs><path id="selo-circulo" d="M100 100 m-82 0 a82 82 0 1 1 164 0 a82 82 0 1 1 -164 0"/></defs>
+            <text><textPath href="#selo-circulo" textLength="510" lengthAdjust="spacing">R.BLACK BARBEARIA • R.BLACK BARBEARIA •</textPath></text>
+          </svg>
+          <svg class="selo-rb" viewBox="0 0 100 120" fill="none" stroke="currentColor">
+            <path pathLength="1" d="M15.5 8 V112" stroke-width="13"/>
+            <path pathLength="1" d="M27.5 8 V112" stroke-width="5"/>
+            <path pathLength="1" d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" stroke-width="9"/>
+            <path pathLength="1" d="M36 30 L88 113" stroke-width="9"/>
+            <path pathLength="1" d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" stroke-width="9"/>
+          </svg>
+        </div>
+        <h1 class="titulo-display bloco" aria-label="A experiência que você merece.">
+          <span class="linha" aria-hidden="true">A experiência</span>
+          <span class="linha" aria-hidden="true">que você</span>
+          <span class="linha" aria-hidden="true">merece.</span>
+        </h1>
+        <p class="abertura-sub">Cortes, barba, prótese capilar e tratamentos em Pombos e Vitória de Santo Antão. Atendimento infantil com equipe especializada. Escolha a unidade, o profissional e o horário em menos de um minuto.</p>
+        <div class="abertura-acoes">
+          <button class="botao botao-claro botao-g" data-agendar>Agendar horário <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <a class="botao botao-linha botao-g" href="#servicos">Ver serviços</a>
+        </div>
+
+        <div class="destaques" role="list" aria-label="Destaques">
+          <!-- preenchido pelo app.js -->
+        </div>
+      </div>
+
+      <div class="abertura-app">
+        <div class="moldura" id="moldura" aria-label="Agendamento R.Black">
+          <div class="app" id="app"></div>
+        </div>
+        <p class="moldura-legenda">Agendamento direto, sem baixar outro aplicativo.</p>
+      </div>
+    </section>
+
+    <!-- FAIXA -->
+    <div class="faixa" aria-hidden="true">
+      <div class="faixa-trilho">
+        <span>R.Black Barbearia</span><i></i><span>Pombos</span><i></i><span>Vitória de Santo Antão</span><i></i>
+        <span>R.Black Barbearia</span><i></i><span>Pombos</span><i></i><span>Vitória de Santo Antão</span><i></i>
+      </div>
+    </div>
+
+    <!-- SERVIÇOS -->
+    <section class="secao" id="servicos" aria-labelledby="t-servicos">
+      <div class="secao-cabeca">
+        <h2 class="titulo-secao" id="t-servicos">Serviços</h2>
+        <p class="secao-intro">Toque em um serviço para ir direto ao horário. Nesta prévia, preços e durações são de exemplo.</p>
+        <div class="setas" aria-hidden="false">
+          <button class="seta" data-rolar="-1" aria-label="Serviços anteriores"><svg class="ic"><use href="#i-left"/></svg></button>
+          <button class="seta" data-rolar="1" aria-label="Próximos serviços"><svg class="ic"><use href="#i-right"/></svg></button>
+        </div>
+      </div>
+      <ul class="trilho-servicos" id="trilho-servicos"></ul>
+    </section>
+
+    <!-- KIDS -->
+    <section class="secao kids" id="kids" aria-labelledby="t-kids">
+      <div class="kids-quadro" data-mini-story>
+        <div class="mini-segmentos"><span></span><span></span></div>
+        <button class="mini-pausa" aria-label="Pausar fotos"><svg class="ic"><use href="#i-pause"/></svg></button>
+        <button class="mini-prox" aria-label="Próxima foto"></button>
+        <img src="assets/fotos/kids-carro.jpg" alt="Criança sentada na cadeira em formato de carrinho vermelho" class="ativo" loading="lazy">
+        <img src="assets/fotos/kids-corte.jpg" alt="Barbeiro cortando o cabelo de um bebê que segura um controle de videogame" loading="lazy">
+      </div>
+      <div class="kids-texto">
+        <h2 class="titulo-secao" id="t-kids">Primeiro corte,<br>sem susto.</h2>
+        <p>A R.Black é especialista em atendimento infantil. A equipe estuda como a criança sente o salão, do barulho da máquina à luz, ao cheiro e ao toque, e ajusta o atendimento a isso.</p>
+        <ul class="kids-lista">
+          <li><strong>Cadeira de carrinho</strong><span>A criança senta para brincar, não para esperar.</span></li>
+          <li><strong>Sons, luzes e toque</strong><span>Atenção ao barulho da máquina, à luz e ao toque, com pausa quando a criança precisa.</span></li>
+          <li><strong>No tempo dela</strong><span>Horário com folga para o corte não virar correria.</span></li>
+        </ul>
+        <button class="botao botao-claro botao-g" data-agendar="kids">Agendar corte infantil <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </section>
+
+    <!-- PRÓTESE -->
+    <section class="secao protese" id="protese" aria-labelledby="t-protese">
+      <div class="protese-texto">
+        <h2 class="titulo-secao" id="t-protese">Prótese capilar e tratamentos.</h2>
+        <p>Avaliação, aplicação e manutenção da prótese na mesma cadeira em que você corta o cabelo. Para quem quer cuidar dos fios antes disso, tratamentos com óleos e ativos para o couro cabeludo.</p>
+        <dl class="protese-passos">
+          <div><dt>Avaliação</dt><dd>Conversa, medida e escolha da base.</dd></div>
+          <div><dt>Aplicação</dt><dd>Fixação, corte e acabamento integrados ao seu cabelo.</dd></div>
+          <div><dt>Manutenção</dt><dd>Retorno agendado para limpeza e refixação.</dd></div>
+        </dl>
+        <div class="abertura-acoes">
+          <button class="botao botao-claro botao-g" data-agendar="protese">Agendar avaliação</button>
+          <button class="botao botao-linha botao-g" data-agendar="tratamento">Ver tratamentos</button>
+        </div>
+      </div>
+      <div class="protese-fotos">
+        <figure class="foto-alta"><img src="assets/fotos/protese.jpg" alt="Mãos ajustando a base de uma prótese capilar" loading="lazy"></figure>
+        <figure class="foto-alta deslocada"><img src="assets/fotos/protese-maquina.jpg" alt="Acabamento com máquina na lateral do cabelo" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- UNIDADES -->
+    <section class="secao unidades-secao" id="unidades" aria-labelledby="t-unidades">
+      <div class="unidades-cabeca">
+        <h2 class="titulo-secao" id="t-unidades">Duas unidades</h2>
+        <p class="secao-intro">Escolha a mais perto de você. O agendamento é o mesmo nas duas.</p>
+      </div>
+      <div class="unidades" id="lista-unidades"></div>
+    </section>
+
+    <!-- EQUIPE -->
+    <section class="equipe" id="equipe" aria-labelledby="t-equipe">
+      <figure class="equipe-foto">
+        <img src="assets/fotos/equipe.jpg" alt="Equipe da R.Black reunida no salão, todos de uniforme preto" loading="lazy">
+      </figure>
+      <div class="equipe-texto">
+        <h2 class="titulo-secao" id="t-equipe">Quem cuida<br>de você.</h2>
+        <p>Escolha o profissional na hora de agendar ou deixe com a gente. Nomes de exemplo: aqui entram a equipe real e a foto de cada um.</p>
+        <ul class="equipe-lista" id="lista-equipe"></ul>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="secao insta" aria-labelledby="t-insta">
+      <div class="secao-cabeca">
+        <h2 class="titulo-secao" id="t-insta">Da cadeira<br>para o feed.</h2>
+        <a class="botao botao-linha" href="https://www.instagram.com/barbeariarblack/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-insta"/></svg> @barbeariarblack</a>
+      </div>
+      <div class="mosaico">
+        <img src="assets/fotos/corte-desenho.jpg" alt="Degradê com risco desenhado na lateral" loading="lazy">
+        <img src="assets/fotos/salao.jpg" alt="Salão com cadeiras de couro caramelo e espelhos em arco iluminados" loading="lazy">
+        <img src="assets/fotos/barba.jpg" alt="Barbeiro de óculos acertando a barba de um cliente" loading="lazy">
+        <img src="assets/fotos/cliente.jpg" alt="Cliente de barba cheia sorrindo depois do atendimento" loading="lazy">
+        <img src="assets/fotos/parede-logo.jpg" alt="Parede com o logotipo circular R.Black Barbearia" loading="lazy">
+        <img src="assets/fotos/fachada.jpg" alt="Entrada iluminada da barbearia com o letreiro R.Black" loading="lazy">
+      </div>
+    </section>
+
+    <!-- FECHO -->
+    <section class="fecho" aria-labelledby="t-fecho">
+      <svg class="fecho-rb" aria-hidden="true"><use href="#rb"/></svg>
+      <h2 class="titulo-display" id="t-fecho">Seu horário<br>está a um toque.</h2>
+      <button class="botao botao-claro botao-g" data-agendar>Agendar agora <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-linha">
+      <span class="rodape-marca"><svg aria-hidden="true"><use href="#rb"/></svg> Barbearia R.Black</span>
+      <span>Pombos · Vitória de Santo Antão · PE</span>
+      <a href="https://www.instagram.com/barbeariarblack/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="rodape-linha rodape-fino">
+      <span>Prévia de apresentação. Preços, nomes da equipe, endereços e horários são exemplos.</span>
+      <span>Desenvolvido por Fourtech Solutions</span>
+    </div>
+  </footer>
+
+  <!-- Barra inferior (celular) -->
+  <nav class="barra" aria-label="Atalhos">
+    <a href="#topo"><svg class="ic"><use href="#i-home"/></svg><span>Início</span></a>
+    <a href="#servicos"><svg class="ic"><use href="#i-scissors"/></svg><span>Serviços</span></a>
+    <button class="barra-agendar" data-agendar aria-label="Agendar horário"><svg class="ic"><use href="#i-cal"/></svg></button>
+    <a href="#unidades"><svg class="ic"><use href="#i-pin"/></svg><span>Unidades</span></a>
+    <button data-app-tela="horarios"><svg class="ic"><use href="#i-clock"/></svg><span>Horários</span></button>
+  </nav>
+
+  <!-- Visualizador de destaques -->
+  <div class="story" id="story" role="dialog" aria-modal="true" aria-label="Destaque" hidden>
+    <div class="story-quadro">
+      <div class="story-segmentos" id="story-segmentos"></div>
+      <div class="story-topo">
+        <span class="story-avatar"><img id="story-avatar" src="assets/fotos/kids-carro.jpg" alt=""></span>
+        <strong id="story-nome"></strong>
+        <button class="story-btn" id="story-pausa" aria-label="Pausar"><svg class="ic"><use href="#i-pause"/></svg></button>
+        <button class="story-btn" id="story-fechar" aria-label="Fechar destaque"><svg class="ic"><use href="#i-x"/></svg></button>
+      </div>
+      <img class="story-foto" id="story-foto" src="assets/fotos/kids-carro.jpg" alt="">
+      <button class="story-zona story-zona-esq" id="story-ant" aria-label="Quadro anterior"></button>
+      <button class="story-zona story-zona-dir" id="story-prox" aria-label="Próximo quadro"></button>
+      <div class="story-legenda">
+        <h3 id="story-titulo"></h3>
+        <p id="story-texto"></p>
+        <button class="botao botao-claro" id="story-cta">Agendar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

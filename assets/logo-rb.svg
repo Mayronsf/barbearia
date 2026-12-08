@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" fill="none" stroke="currentColor">
+  <!-- Monograma RB redesenhado a partir da parede da loja. Trocar pelo vetor original quando disponível. -->
+  <rect x="9" y="8" width="13" height="104" fill="currentColor" stroke="none"/>
+  <rect x="25" y="8" width="5" height="104" fill="currentColor" stroke="none"/>
+  <path d="M30 12.5 H58 A19.5 19.5 0 0 1 58 51.5 H45" stroke-width="9" stroke-linejoin="miter"/>
+  <path d="M36 30 L88 113" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M55 60.5 H63 A23 23 0 0 1 63 107.5 H30" stroke-width="9"/>
+</svg>
